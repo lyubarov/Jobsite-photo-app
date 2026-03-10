@@ -1,0 +1,30 @@
+{
+  "id": "log_1718200000000_x7k2m",
+  "createdAt": "2024-06-12T09:23:00.000Z",
+  "location": {
+    "latitude": 40.712776,
+    "longitude": -74.005974,
+    "accuracy": 8,
+    "timestamp": "2024-06-12T09:22:58.000Z"
+  },
+  "transcript": "Electrical rough-in on floor 3 is about 60% complete. Conduit runs in the south corridor are done. Waiting on switchgear delivery, expected Friday. Inspector visit scheduled for next Monday. No major blockers right now.",
+  "structured": {
+    "project": null,
+    "area": "floor 3",
+    "trade": "Electrical",
+    "status": "In Progress",
+    "progress_summary": "Electrical rough-in on floor 3 is about 60% complete. Conduit runs in the south corridor are done.",
+    "risks": [
+      "Waiting on switchgear delivery, expected Friday"
+    ],
+    "next_steps": [
+      "Inspector visit scheduled for next Monday"
+    ],
+    "materials_on_site": [
+      "Waiting on switchgear delivery, expected Friday"
+    ],
+    "percent_complete": 60,
+    "tags": ["electrical", "rough-in", "switchgear", "conduit", "inspection"],
+    "confidence": 0.9
+  }
+}
